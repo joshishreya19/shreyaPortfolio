@@ -1,3 +1,4 @@
+import { BASE } from "./base.js";
 import HomePage from "./components/HomePage.jsx";
 import VoomCaseStudy from "./components/VoomCaseStudy.jsx";
 import PelPayCaseStudy from "./components/PelPayCaseStudy.jsx";
@@ -15,7 +16,8 @@ const ROUTES = {
 };
 
 export default function App() {
-  const path = window.location.pathname.replace(/\/+$/, "") || "/";
+  // Strip the deploy sub-folder (BASE) so routes match on any host.
+  const path = ("/" + window.location.pathname.slice(BASE.length)).replace(/\/+$/, "") || "/";
   const Page = ROUTES[path] || HomePage;
   return <Page />;
 }

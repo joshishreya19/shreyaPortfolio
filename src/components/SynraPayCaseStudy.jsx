@@ -1,3 +1,4 @@
+import { url } from "../base.js";
 import { useEffect, useRef } from "react";
 import "./SynraPayCaseStudy.css";
 import markup from "./SynraPayCaseStudy.html?raw";
@@ -11,7 +12,8 @@ import markup from "./SynraPayCaseStudy.html?raw";
 
 const FILES = import.meta.glob("../assets/synrapay-cs/*.{webp,png}", { eager: true, import: "default" });
 const ASSET = Object.fromEntries(Object.entries(FILES).map(([path, url]) => [path.split("/").pop(), url]));
-const HTML = markup.replace(/(["'])img\/([\w.-]+)\1/g, (_, q, name) => `${q}${ASSET[name] || ""}${q}`);
+const HTML = markup.replace(/(["'])img\/([\w.-]+)\1/g, (_, q, name) => `${q}${ASSET[name] || ""}${q}`)
+  .replace(/href="\/([^"]*)"/g, (_, p) => `href="${url("/" + p)}"`);
 
 export default function SynraPayCaseStudy() {
   const root = useRef(null);
@@ -50,7 +52,7 @@ export default function SynraPayCaseStudy() {
 
   return (
     <div className="scs" ref={root}>
-      <a className="scs-back" href="/">
+      <a className="scs-back" href={url("/")}>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M19 12H5M11 6l-6 6 6 6" />
         </svg>

@@ -1,3 +1,4 @@
+import { url } from "../base.js";
 import { useEffect } from "react";
 import { PROFILE, LINKS } from "./HomePage.jsx";
 import voomToday from "../assets/voom-today.webp";
@@ -34,7 +35,7 @@ const STORY = [
     ],
     phones: [synrapayHome, synrapayInsights, synrapayLink],
     imageAlt: "SynraPay merchant app: home, insights and a ready payment link",
-    link: { label: "Read the SynraPay case study", href: "/work/synrapay" },
+    link: { label: "Read the SynraPay case study", href: url("/work/synrapay") },
   },
   {
     text: [
@@ -48,7 +49,7 @@ const STORY = [
     ],
     image: voomToday,
     imageAlt: "Voom Today dashboard",
-    link: { label: "Read the Voom case study", href: "/work/voom" },
+    link: { label: "Read the Voom case study", href: url("/work/voom") },
   },
   {
     text: [
@@ -64,7 +65,7 @@ const STORY = [
     ],
     phones: [pelpayHome, pelpayCards, pelpayAi],
     imageAlt: "PelPay iOS app: home, cards and Ask PelPay",
-    link: { label: "Read the PelPay case study", href: "/work/pelpay" },
+    link: { label: "Read the PelPay case study", href: url("/work/pelpay") },
   },
 ];
 
@@ -206,7 +207,7 @@ export default function AboutPage() {
   return (
     <div className="ab">
       <header className="ab-top">
-        <a className="ab-back" href="/">
+        <a className="ab-back" href={url("/")}>
           <Icon name="arrowLeft" /> Back to home
         </a>
         <a className="ab-cta" href={LINKS.contact}>
@@ -315,7 +316,7 @@ export default function AboutPage() {
               <a className="ab-btn ab-btn--primary" href={LINKS.contact}>
                 Email me
               </a>
-              <a className="ab-btn ab-btn--ghost" href="/">
+              <a className="ab-btn ab-btn--ghost" href={url("/")}>
                 See my work <Icon name="arrowRight" size={16} />
               </a>
             </div>

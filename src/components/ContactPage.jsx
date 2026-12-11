@@ -1,3 +1,4 @@
+import { url } from "../base.js";
 import { useEffect, useState } from "react";
 import ContactForm from "./ContactForm.jsx";
 import { PROFILE, LINKS } from "./HomePage.jsx";
@@ -78,11 +79,11 @@ export default function ContactPage() {
   return (
     <div className="cp">
       <header className="cp-top">
-        <a className="cp-back" href="/">
+        <a className="cp-back" href={url("/")}>
           <Icon name="arrowLeft" size={18} /> Back to home
         </a>
         <nav className="cp-nav" aria-label="Main">
-          <a href="/">Work</a>
+          <a href={url("/")}>Work</a>
           <a href={LINKS.about}>About</a>
         </nav>
       </header>

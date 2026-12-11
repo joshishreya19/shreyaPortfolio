@@ -1,3 +1,4 @@
+import { url } from "../base.js";
 import { useEffect, useRef } from "react";
 import "./PelPayCaseStudy.css";
 import markup from "./PelPayCaseStudy.html?raw";
@@ -38,7 +39,7 @@ export default function PelPayCaseStudy() {
 
   return (
     <div className="pcs" ref={root}>
-      <a className="pcs-back" href="/">
+      <a className="pcs-back" href={url("/")}>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M19 12H5M11 6l-6 6 6 6" />
         </svg>

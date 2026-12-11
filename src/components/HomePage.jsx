@@ -1,3 +1,4 @@
+import { url } from "../base.js";
 import "./HomePage.css";
 import shreyaPhoto from "../assets/shreya-joshi.jpg";
 import voomToday from "../assets/voom-today.webp";
@@ -26,8 +27,8 @@ export const PROFILE = {
 };
 
 export const LINKS = {
-  about: "/about",
-  contact: "/contact",
+  about: url("/about"),
+  contact: url("/contact"),
   linkedin: "https://www.linkedin.com/in/shreya-joshi-5b5458200",
   behance: "https://www.behance.net/shreyajoshi33",
 };
@@ -48,7 +49,7 @@ const PROJECTS = [
     area: "t1",
     name: "SynraPay",
     meta: "Checkout, merchant app & dashboard · 118 screens",
-    href: "/work/synrapay",
+    href: url("/work/synrapay"),
     icon: "card",
     logo: synrapayLogo, // full app icon, fills the square
     iconBg: "linear-gradient(135deg, #F51D15, #FA4D09)",
@@ -61,7 +62,7 @@ const PROJECTS = [
     area: "t2",
     name: "Voom",
     meta: "AI marketing workspace · 71 screens",
-    href: "/work/voom",
+    href: url("/work/voom"),
     icon: "sparkle",
     logo: voomMark,
     logoInset: true, // transparent mark, shown on the dark tile below
@@ -75,7 +76,7 @@ const PROJECTS = [
     area: "t3",
     name: "PelPay",
     meta: "Money, crypto & cards wallet · 66 screens",
-    href: "/work/pelpay",
+    href: url("/work/pelpay"),
     icon: "wallet",
     logo: pelpayIcon,
     iconBg: "linear-gradient(135deg, #FFA318, #FF5A24)",
