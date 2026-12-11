@@ -1,0 +1,1314 @@
+<!-- Voom case study markup. Kept as plain HTML so it matches the design file exactly.
+     Image paths like assets/today.webp are swapped for the real files in VoomCaseStudy.jsx. -->
+
+<!-- ══════════════ COVER ══════════════ -->
+<section class="band dark" style="padding:0;min-height:100vh;display:flex;align-items:center">
+  <div class="grid-bg"></div>
+  <div class="bloom v" style="width:760px;height:760px;left:-180px;top:-200px"></div>
+  <div class="bloom m" style="width:620px;height:620px;right:-140px;bottom:-220px;opacity:.38"></div>
+  <div class="wrap" style="padding:120px 0">
+    <div style="display:flex;align-items:center;gap:16px">
+      <img src="assets/mark.png" alt="" style="width:34px;height:auto">
+      <span class="tiny" style="color:#AEB7C8">Voom — AI marketing workspace</span>
+    </div>
+
+    <h1 class="display" style="margin-top:56px;color:#F7F8FB;max-width:15ch">
+      Give the small<br>team a <em>marketing<br>manager</em>, not<br>another <b>dashboard.</b>
+    </h1>
+
+    <p class="lede" style="margin-top:38px;color:#AEB7C8;max-width:54ch">
+      A product design case study on Voom and MARA — turning twenty-three
+      interviews with owner-operators into an AI workspace that plans, drafts,
+      schedules and reports, while the human keeps the last word.
+    </p>
+
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:44px">
+      <span class="pill"><i></i>End-to-end product design</span>
+      <span class="pill"><i style="background:#D940E9"></i>AI SaaS</span>
+      <span class="pill"><i style="background:#21BDEA"></i>71 screens · light &amp; dark</span>
+      <span class="pill"><i style="background:#79D9BB"></i>Design system</span>
+    </div>
+
+    <div class="mt-l cover-meta" style="display:grid;grid-template-columns:repeat(4,1fr);gap:28px;
+         border-top:1px solid rgba(255,255,255,.14);padding-top:26px">
+      <div><div class="tiny">Role</div><div style="margin-top:9px;font-size:15px;font-weight:500;color:#F7F8FB">Product designer<br>Research → UI → system</div></div>
+      <div><div class="tiny">Timeline</div><div style="margin-top:9px;font-size:15px;font-weight:500;color:#F7F8FB">14 weeks<br>2026</div></div>
+      <div><div class="tiny">Platform</div><div style="margin-top:9px;font-size:15px;font-weight:500;color:#F7F8FB">Responsive web<br>Mobile companion</div></div>
+      <div><div class="tiny">Market</div><div style="margin-top:9px;font-size:15px;font-weight:500;color:#F7F8FB">UAE &amp; GCC<br>SMB / solo founders</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTENTS ══════════════ -->
+<section class="band light" style="padding:96px 0">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>Contents</div>
+        <h2 class="h2 mt-s">What’s<br><b>inside.</b></h2>
+        <p class="mt-s" style="font-size:15.5px">Research first, screens second. Every surface
+          in this study traces back to a sentence somebody said out loud.</p>
+      </div>
+      <ul class="toc">
+        <li><a href="#c01"><span class="n">01</span><span class="t">Context &amp; the brief</span><span class="k">Framing</span></a></li>
+        <li><a href="#c02"><span class="n">02</span><span class="t">Landscape scan</span><span class="k">Research</span></a></li>
+        <li><a href="#c03"><span class="n">03</span><span class="t">How the research ran</span><span class="k">Method</span></a></li>
+        <li><a href="#c04"><span class="n">04</span><span class="t">Jobs to be done</span><span class="k">Synthesis</span></a></li>
+        <li><a href="#c05"><span class="n">05</span><span class="t">Who we&rsquo;re designing for</span><span class="k">Personas</span></a></li>
+        <li><a href="#c06"><span class="n">06</span><span class="t">A week, as it is today</span><span class="k">Journey</span></a></li>
+        <li><a href="#c07"><span class="n">07</span><span class="t">Assumptions we got wrong</span><span class="k">Findings</span></a></li>
+        <li><a href="#c08"><span class="n">08</span><span class="t">The problem, and the bet</span><span class="k">Strategy</span></a></li>
+        <li><a href="#c09"><span class="n">09</span><span class="t">Four design principles</span><span class="k">Principles</span></a></li>
+        <li><a href="#c10"><span class="n">10</span><span class="t">User flows, end to end</span><span class="k">Interactive</span></a></li>
+        <li><a href="#c11"><span class="n">11</span><span class="t">Wireframes to high fidelity</span><span class="k">Process</span></a></li>
+        <li><a href="#c12"><span class="n">12</span><span class="t">Onboarding as an interview</span><span class="k">Design</span></a></li>
+        <li><a href="#c13"><span class="n">13</span><span class="t">Structure &amp; the Today surface</span><span class="k">Design</span></a></li>
+        <li><a href="#c14"><span class="n">14</span><span class="t">MARA and the autonomy dial</span><span class="k">AI</span></a></li>
+        <li><a href="#c15"><span class="n">15</span><span class="t">Designing for trust</span><span class="k">AI</span></a></li>
+        <li><a href="#c16"><span class="n">16</span><span class="t">Type, colour, grid</span><span class="k">System</span></a></li>
+        <li><a href="#c17"><span class="n">17</span><span class="t">Responsive &amp; breakpoints</span><span class="k">Responsive</span></a></li>
+        <li><a href="#c18"><span class="n">18</span><span class="t">Dark theme &amp; component states</span><span class="k">System</span></a></li>
+        <li><a href="#c19"><span class="n">19</span><span class="t">Prototype &amp; handoff</span><span class="k">Handoff</span></a></li>
+        <li><a href="#c20"><span class="n">20</span><span class="t">What I contributed</span><span class="k">My role</span></a></li>
+        <li><a href="#c21"><span class="n">21</span><span class="t">What we verified</span><span class="k">Outcome</span></a></li>
+        <li><a href="#c22"><span class="n">22</span><span class="t">Still open</span><span class="k">Honest</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 01 CONTEXT ══════════════ -->
+<section class="band dark" id="c01">
+  <div class="bloom v" style="width:620px;height:620px;right:-200px;top:-180px;opacity:.3"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">01</div>
+      <div class="right">
+        <div class="kicker">Context</div>
+        <h2 class="h2">The brief was<br><b>&ldquo;a social media tool.&rdquo;</b></h2>
+      </div>
+    </div>
+
+    <div class="split">
+      <div class="sticky">
+        <div class="pill"><i></i>Starting point</div>
+        <p class="mt-s">Voom arrived as a scheduling product with an AI feature bolted on.
+          Three weeks of talking to its intended users turned it into something else:
+          a marketing manager that happens to publish.</p>
+        <div class="chips mt-s">
+          <span class="chip">Scheduling</span><span class="chip">Copy generation</span>
+          <span class="chip">Analytics</span><span class="chip">Multi-channel</span>
+        </div>
+      </div>
+      <div>
+        <div class="quote">
+          <span class="gl">&ldquo;</span>
+          <blockquote>I don’t need another place to put posts. I need someone to tell me what to post.</blockquote>
+          <cite>P07 · Skincare brand owner · Dubai · 2 staff</cite>
+        </div>
+        <div class="cols c2 mt" style="gap:22px">
+          <div class="card">
+            <div class="tiny">The ask</div>
+            <h4 class="h4" style="margin-top:12px">Ship a competitive scheduler</h4>
+            <p style="margin-top:10px;font-size:15px">Calendar, composer, queues, a few charts.
+              Everything the category already has, plus generated captions.</p>
+          </div>
+          <div class="card" style="background:linear-gradient(135deg,rgba(112,71,255,.22),rgba(217,64,233,.10));border-color:rgba(201,193,255,.3)">
+            <div class="tiny" style="color:#C9C1FF">What we shipped instead</div>
+            <h4 class="h4" style="margin-top:12px">An operator you supervise</h4>
+            <p style="margin-top:10px;font-size:15px;color:#DDD8F7">MARA holds the plan, drafts the week,
+              and asks permission at exactly the points the research said people need it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 02 LANDSCAPE ══════════════ -->
+<section class="band light" id="c02">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">02</div>
+      <div class="right">
+        <div class="kicker">Research · Landscape</div>
+        <h2 class="h2">Everyone sells <b>hours saved.</b><br>Nobody sells <b>decisions made.</b></h2>
+      </div>
+    </div>
+
+    <p class="lede">Nine tools reviewed, each used for a full posting week on a real account.
+      The pattern held: the category automates the typing and leaves the thinking
+      exactly where it was — with an owner who has twenty minutes on a Sunday.</p>
+
+    <div class="scan mt">
+      <div class="srow head"><span>Tool</span><span>What it automates</span><span>What it leaves to you</span><span>Gap</span></div>
+      <div class="srow"><div class="nm">Buffer / Later</div><span>Queueing and posting times</span><span>What to say, and why this week</span><span class="mono">Strategy</span></div>
+      <div class="srow"><div class="nm">Hootsuite</div><span>Multi-channel distribution, reporting</span><span>Reading the report and acting on it</span><span class="mono">Judgement</span></div>
+      <div class="srow"><div class="nm">Jasper / Copy.ai</div><span>Draft copy on request</span><span>Knowing what to request</span><span class="mono">Initiative</span></div>
+      <div class="srow"><div class="nm">Canva Scheduler</div><span>Design → post in one place</span><span>Cadence, campaigns, follow-through</span><span class="mono">Continuity</span></div>
+      <div class="srow"><div class="nm">Agency retainer</div><span>Effectively everything</span><span>AED 6–15k a month</span><span class="mono">Cost</span></div>
+      <div class="srow us"><div class="nm" style="color:#5B35D6">Voom + MARA</div><span>The plan, the drafts, the schedule, the read-back</span><span>Approval, taste, the final word</span><span class="mono" style="color:#5B35D6">—</span></div>
+    </div>
+
+    <div class="cols c3 mt">
+      <div class="card">
+        <div class="stat">9</div>
+        <div class="h4" style="margin-top:14px">tools used for a full week</div>
+        <p style="margin-top:8px;font-size:15px">Same brand, same calendar, same two channels, so the comparison was lived rather than read.</p>
+      </div>
+      <div class="card">
+        <div class="stat">0</div>
+        <div class="h4" style="margin-top:14px">that proposed a week unasked</div>
+        <p style="margin-top:8px;font-size:15px">Every one waited for a prompt. The blank state was always the user’s problem to solve.</p>
+      </div>
+      <div class="card">
+        <div class="stat">2</div>
+        <div class="h4" style="margin-top:14px">explained why a post was suggested</div>
+        <p style="margin-top:8px;font-size:15px">And neither let you disagree with the reason without starting the draft over.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 03 METHOD ══════════════ -->
+<section class="band dark" id="c03">
+  <div class="bloom c" style="width:520px;height:520px;left:-160px;bottom:-200px;opacity:.26"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">03</div>
+      <div class="right">
+        <div class="kicker">Method</div>
+        <h2 class="h2">Twenty-three people,<br>and <b>their actual Sundays.</b></h2>
+      </div>
+    </div>
+
+    <div class="split">
+      <div class="sticky">
+        <p>Recruiting screened for one thing: the person who decides what gets posted
+          is the same person who runs the business. No marketing departments, no agencies
+          of record, no social media managers.</p>
+        <p class="mt-s">Interviews ran sixty minutes over video. The second half was
+          always a screen-share of whatever they were actually using — notes app,
+          spreadsheet, WhatsApp to a cousin who designs.</p>
+      </div>
+      <div>
+        <div class="cols c2">
+          <div class="card"><div class="stat">23</div><div class="h4" style="margin-top:12px">depth interviews</div>
+            <p style="margin-top:8px;font-size:15px">Dubai, Sharjah, Abu Dhabi, Riyadh. Retail, F&amp;B, clinics, services, e-commerce.</p>
+            <div class="bar"><i style="width:100%"></i></div></div>
+          <div class="card"><div class="stat">11</div><div class="h4" style="margin-top:12px">workflow shadowing</div>
+            <p style="margin-top:8px;font-size:15px">Watched a real posting session end to end, timed, without helping.</p>
+            <div class="bar"><i style="width:48%"></i></div></div>
+          <div class="card"><div class="stat">148</div><div class="h4" style="margin-top:12px">survey responses</div>
+            <p style="margin-top:8px;font-size:15px">Used to size the patterns, never to find them. Qualitative led.</p>
+            <div class="bar"><i style="width:84%"></i></div></div>
+          <div class="card"><div class="stat">5</div><div class="h4" style="margin-top:12px">usability rounds</div>
+            <p style="margin-top:8px;font-size:15px">Prototype tested at weeks 5, 7, 9, 11 and 13 with returning participants.</p>
+            <div class="bar"><i style="width:36%"></i></div></div>
+        </div>
+
+        <div class="card mt" style="background:transparent;border-style:dashed">
+          <div class="tiny">Analysis</div>
+          <h4 class="h4" style="margin-top:12px">417 quotes → 38 clusters → 5 jobs</h4>
+          <p style="margin-top:10px;font-size:15px">Affinity mapping over two days with the founding engineer in the room,
+            so the jobs that survived were ones we could actually build against.
+            Three clusters were dropped as real but out of scope: paid media, influencer
+            outreach, and customer support inbox.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 04 JTBD ══════════════ -->
+<section class="band light" id="c04">
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">04</div>
+      <div class="right">
+        <div class="kicker">Synthesis</div>
+        <h2 class="h2">Five jobs,<br><b>in their words.</b></h2>
+      </div>
+    </div>
+
+    <ol class="jtbd">
+      <li><div class="q">“Tell me what this week should look like, before I open anything.”</div>
+        <p>The hardest moment isn’t writing — it’s the blank Sunday. A proposed week is worth
+          more than a better editor. Became the Marketing Plan and the Today briefing.</p></li>
+      <li><div class="q">“Write it the way I’d write it, not the way AI writes.”</div>
+        <p>Every participant could spot generated copy, and all but two found it embarrassing
+          to publish. Became the brand voice capture in setup, and per-channel preview before send.</p></li>
+      <li><div class="q">“Don’t let it post something I haven’t seen.”</div>
+        <p>Universal, non-negotiable, and the single biggest barrier to adopting any AI tool.
+          Became the approval queue and the three-mode autonomy dial.</p></li>
+      <li><div class="q">“When something breaks, tell me in a way I can fix.”</div>
+        <p>Expired tokens and silent failures were the most-cited reason people abandoned
+          schedulers. Became explicit channel states and a reconnect path that names the cause.</p></li>
+      <li><div class="q">“Tell me if it worked, in one sentence.”</div>
+        <p>Nobody read the analytics tab twice. Became a read-back in plain language
+          on Today, with the chart available underneath for anyone who wants it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ══════════════ 05 PERSONAS ══════════════ -->
+<section class="band dark" id="c05">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">05</div>
+      <div class="right">
+        <div class="kicker">Personas</div>
+        <h2 class="h2">Three people the<br>product <b>answers to.</b></h2>
+      </div>
+    </div>
+
+    <div class="cols c3">
+      <div class="card" style="background:linear-gradient(135deg,rgba(112,71,255,.24),rgba(217,64,233,.10));border-color:rgba(201,193,255,.3)">
+        <div class="tiny" style="color:#C9C1FF">Primary · 14 of 23</div>
+        <h3 class="h3" style="margin-top:14px;color:#F7F8FB">Shreya Joshi</h3>
+        <div class="mono" style="margin-top:7px;color:#C9C1FF">Founder, Glow Naturally · Dubai · 2 staff</div>
+        <p style="margin-top:18px;color:#DDD8F7;font-size:15px">Runs a skincare brand out of a studio in Al Quoz.
+          Posts four times a week when things are calm, zero when they aren’t.</p>
+        <div class="rule" style="margin:20px 0;background:rgba(255,255,255,.18)"></div>
+        <div class="tiny" style="color:#C9C1FF">Needs</div>
+        <p style="margin-top:8px;color:#DDD8F7;font-size:14.5px">A week proposed for her. Copy that sounds like
+          her voice notes. To never be surprised by something that went out.</p>
+        <div class="tiny" style="margin-top:18px;color:#C9C1FF">Fears</div>
+        <p style="margin-top:8px;color:#DDD8F7;font-size:14.5px">Looking generic. Paying for something
+          that becomes another tab she doesn’t open.</p>
+      </div>
+
+      <div class="card">
+        <div class="tiny">Secondary · 6 of 23</div>
+        <h3 class="h3" style="margin-top:14px">Reem Al Hashimi</h3>
+        <div class="mono" style="margin-top:7px">Marketing lead, 3-clinic group · Abu Dhabi</div>
+        <p style="margin-top:18px;font-size:15px">Approves rather than creates. Three locations,
+          two languages, one compliance review she cannot skip.</p>
+        <div class="rule" style="margin:20px 0"></div>
+        <div class="tiny">Needs</div>
+        <p style="margin-top:8px;font-size:14.5px">A queue, not a feed. Clear states, audit of
+          who approved what, and nothing publishing on its own.</p>
+        <div class="tiny" style="margin-top:18px">Fears</div>
+        <p style="margin-top:8px;font-size:14.5px">A medical claim going out unreviewed.</p>
+      </div>
+
+      <div class="card">
+        <div class="tiny">Tertiary · 3 of 23</div>
+        <h3 class="h3" style="margin-top:14px">Omar Khalid</h3>
+        <div class="mono" style="margin-top:7px">Freelance marketer · 6 client accounts · Riyadh</div>
+        <p style="margin-top:18px;font-size:15px">Fluent in the category and sceptical of all of it.
+          Switches between brands a dozen times a day.</p>
+        <div class="rule" style="margin:20px 0"></div>
+        <div class="tiny">Needs</div>
+        <p style="margin-top:8px;font-size:14.5px">Speed, keyboard paths, per-brand voice
+          that doesn’t bleed between workspaces.</p>
+        <div class="tiny" style="margin-top:18px">Fears</div>
+        <p style="margin-top:8px;font-size:14.5px">Posting client A’s copy to client B.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 06 JOURNEY ══════════════ -->
+<section class="band light" id="c06">
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">06</div>
+      <div class="right">
+        <div class="kicker">Journey · Before</div>
+        <h2 class="h2">Shreya’s week,<br><b>as it actually runs.</b></h2>
+      </div>
+    </div>
+    <p class="lede">Composite of eleven shadowed sessions. Confidence is self-reported at each
+      stage — the drop on Tuesday is where most weeks quietly stop.</p>
+
+    <div class="journey mt">
+      <div class="jcell"><div class="d">Sun · 21:40</div><div class="t">The blank hour</div>
+        <p>Opens notes, scrolls competitors, writes three ideas, keeps one.</p>
+        <div class="meter"><div class="lbl"><span>Confidence</span><span class="v">58%</span></div><div class="track"><i style="width:58%"></i></div></div></div>
+      <div class="jcell"><div class="d">Mon · 08:15</div><div class="t">Drafting</div>
+        <p>Writes captions in WhatsApp to herself. Rewrites twice. Hashtags copied from last month.</p>
+        <div class="meter"><div class="lbl"><span>Confidence</span><span class="v">66%</span></div><div class="track"><i style="width:66%"></i></div></div></div>
+      <div class="jcell"><div class="d">Tue · 13:00</div><div class="t">The drop</div>
+        <p>Order spike. Nothing gets posted. The plan is now behind and she knows it.</p>
+        <div class="meter"><div class="lbl"><span>Confidence</span><span class="v">21%</span></div><div class="track"><i style="width:21%"></i></div></div></div>
+      <div class="jcell"><div class="d">Thu · 19:30</div><div class="t">Catch-up burst</div>
+        <p>Three posts in forty minutes, straight to feed, no scheduling, quality she’s unhappy with.</p>
+        <div class="meter"><div class="lbl"><span>Confidence</span><span class="v">44%</span></div><div class="track"><i style="width:44%"></i></div></div></div>
+      <div class="jcell"><div class="d">Sat</div><div class="t">No read-back</div>
+        <p>Opens insights, sees numbers, closes it. “It went fine I think.” Nothing carries into next week.</p>
+        <div class="meter"><div class="lbl"><span>Confidence</span><span class="v">29%</span></div><div class="track"><i style="width:29%"></i></div></div></div>
+    </div>
+
+    <div class="cols c3 mt">
+      <div class="card" style="background:transparent;border-style:dashed">
+        <div class="tiny">Pain 01</div><h4 class="h4" style="margin-top:10px">Starting costs more than writing</h4>
+        <p style="margin-top:8px;font-size:15px">Median 34 minutes before the first word was typed.</p></div>
+      <div class="card" style="background:transparent;border-style:dashed">
+        <div class="tiny">Pain 02</div><h4 class="h4" style="margin-top:10px">One bad day ends the week</h4>
+        <p style="margin-top:8px;font-size:15px">8 of 11 sessions never recovered the plan after a single missed day.</p></div>
+      <div class="card" style="background:transparent;border-style:dashed">
+        <div class="tiny">Pain 03</div><h4 class="h4" style="margin-top:10px">Nothing compounds</h4>
+        <p style="margin-top:8px;font-size:15px">No participant could say what had worked last month.</p></div>
+    </div>
+  </div>
+</section>
+<!-- ══════════════ 07 ASSUMPTIONS ══════════════ -->
+<section class="band dark" id="c07">
+  <div class="bloom m" style="width:560px;height:560px;right:-180px;top:-140px;opacity:.26"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">07</div>
+      <div class="right">
+        <div class="kicker">Findings</div>
+        <h2 class="h2">Three things we<br>believed, and <b>shouldn’t have.</b></h2>
+      </div>
+    </div>
+
+    <div class="cols c3">
+      <div class="card">
+        <div class="tiny" style="color:#FFAA82">Assumption 01 · wrong</div>
+        <h4 class="h4" style="margin-top:14px">“People want more control over the AI.”</h4>
+        <p style="margin-top:12px;font-size:15px">They wanted <b style="color:#F7F8FB">less</b> control and
+          <b style="color:#F7F8FB">more visibility.</b> Given a panel of fourteen tuning options, participants
+          set none of them and asked instead to see what MARA was about to do.</p>
+        <div class="rule" style="margin:20px 0;background:rgba(255,255,255,.14)"></div>
+        <div class="mono">→ Fourteen settings became one dial with three positions.</div>
+      </div>
+      <div class="card">
+        <div class="tiny" style="color:#FFAA82">Assumption 02 · wrong</div>
+        <h4 class="h4" style="margin-top:14px">“Onboarding should be short.”</h4>
+        <p style="margin-top:12px;font-size:15px">A three-step setup produced worse output and lower trust.
+          People happily spent <b style="color:#F7F8FB">nine minutes</b> answering questions about
+          their business when each one visibly changed what MARA would write.</p>
+        <div class="rule" style="margin:20px 0;background:rgba(255,255,255,.14)"></div>
+        <div class="mono">→ Setup grew to eight steps, with skip always available.</div>
+      </div>
+      <div class="card">
+        <div class="tiny" style="color:#79D9BB">Assumption 03 · held</div>
+        <h4 class="h4" style="margin-top:14px">“Approval has to be the default.”</h4>
+        <p style="margin-top:12px;font-size:15px">Confirmed in every round. <b style="color:#F7F8FB">23 of 23</b>
+          refused a product that could publish unsupervised on day one — but
+          <b style="color:#F7F8FB">17</b> said they’d grant it later, once it had earned it.</p>
+        <div class="rule" style="margin:20px 0;background:rgba(255,255,255,.14)"></div>
+        <div class="mono">→ Autonomy became something you grant, not a setting you find.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 08 THE BET ══════════════ -->
+<section class="band light tint" id="c08">
+  <div class="ghost">voom</div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">08</div>
+      <div class="right">
+        <div class="kicker">Strategy</div>
+        <h2 class="h2">The problem,<br>stated <b>once.</b></h2>
+      </div>
+    </div>
+
+    <div class="narrow" style="margin:0;text-align:left">
+      <h3 class="display" style="font-size:clamp(30px,4.4vw,58px);max-width:20ch">
+        Owner-operators don’t lack <b>tools</b>.<br>They lack a <em>marketing decision</em><br>they trust enough to act on.
+      </h3>
+    </div>
+
+    <div class="nodes mt-l">
+      <div class="node">
+        <div class="tiny">Today</div>
+        <h4 class="h4" style="margin-top:12px">Software that waits</h4>
+        <p style="margin-top:10px;font-size:15px">A composer, a calendar, a chart. All of them idle
+          until the owner decides what to say. The decision stays the bottleneck,
+          and the decision is the part they’re worst at and least enjoy.</p>
+      </div>
+      <div class="arrow">→</div>
+      <div class="node on">
+        <div class="tiny" style="color:rgba(255,255,255,.85)">The bet</div>
+        <h4 class="h4" style="margin-top:12px">Software that proposes</h4>
+        <p style="margin-top:10px;font-size:15px">MARA arrives with a week already drafted against the brand
+          it interviewed. The owner’s job shifts from authoring to judging —
+          which is faster, and the thing they’re actually good at.</p>
+      </div>
+    </div>
+
+    <div class="cols c3 mt">
+      <div class="card"><div class="tiny">Consequence 01</div>
+        <h4 class="h4" style="margin-top:10px">Every surface opens full</h4>
+        <p style="margin-top:8px;font-size:15px">No blank states in the product’s normal life. An empty
+          calendar is a bug, not a starting condition.</p></div>
+      <div class="card"><div class="tiny">Consequence 02</div>
+        <h4 class="h4" style="margin-top:10px">Approval is the main loop</h4>
+        <p style="margin-top:8px;font-size:15px">The highest-traffic interaction isn’t creating — it’s
+          reviewing. So review got the best ergonomics in the product.</p></div>
+      <div class="card"><div class="tiny">Consequence 03</div>
+        <h4 class="h4" style="margin-top:10px">MARA must show its reasoning</h4>
+        <p style="margin-top:8px;font-size:15px">A proposal you can’t interrogate is a proposal you
+          won’t accept twice. Every suggestion carries its because.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 09 PRINCIPLES ══════════════ -->
+<section class="band dark" id="c09">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">09</div>
+      <div class="right">
+        <div class="kicker">Principles</div>
+        <h2 class="h2">Four rules the<br>whole system <b>obeys.</b></h2>
+      </div>
+    </div>
+
+    <div class="cols c2">
+      <div class="card">
+        <div class="stat" style="font-size:40px">I.</div>
+        <h3 class="h3" style="margin-top:12px">Propose, never surprise</h3>
+        <p style="margin-top:12px">MARA may draft anything and publish nothing the owner hasn’t seen
+          at the autonomy level they set. Every automated action is reversible and announced
+          before it happens, not after.</p>
+      </div>
+      <div class="card">
+        <div class="stat" style="font-size:40px">II.</div>
+        <h3 class="h3" style="margin-top:12px">State over status</h3>
+        <p style="margin-top:12px">A channel is <i>Connected</i>, <i>Expiring</i>, <i>Failed</i> or
+          <i>Not connected</i> — never a green dot you have to interpret. Published means the platform
+          confirmed it, not that Voom sent it.</p>
+      </div>
+      <div class="card">
+        <div class="stat" style="font-size:40px">III.</div>
+        <h3 class="h3" style="margin-top:12px">One decision per screen</h3>
+        <p style="margin-top:12px">Every surface answers a single question — what should I do today,
+          is this ready to go, did it work. Secondary information lives one layer down,
+          never competing for the same glance.</p>
+      </div>
+      <div class="card">
+        <div class="stat" style="font-size:40px">IV.</div>
+        <h3 class="h3" style="margin-top:12px">Restraint is a brand asset</h3>
+        <p style="margin-top:12px">Brand accent is capped at ten percent of any screen. Gradients
+          appear at two angles only. The interface is quiet so that the one thing
+          that needs attention can be loud.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ USER FLOWS (interactive) ══════════════ -->
+<section class="band light" id="c10">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">10</div>
+      <div class="right">
+        <div class="kicker">User journeys · Interactive</div>
+        <h2 class="h2">The whole product,<br>as <b>one map you can walk.</b></h2>
+      </div>
+    </div>
+
+    <p class="lede">Twenty-two destinations, five phases, and every branch the research asked for.
+      Click any stop to see the screen and what is being decided there &mdash; or press
+      <b>Walk the flow</b> and let it drive. Arrow keys work too.</p>
+
+    <div class="fx" id="fx">
+      <div class="fxbar">
+        <button class="fxbtn primary" data-act="play"><span class="ic">&#9654;</span><span class="lb">Walk the flow</span></button>
+        <button class="fxbtn" data-act="prev">&#8592; Prev</button>
+        <button class="fxbtn" data-act="next">Next &#8594;</button>
+        <div class="fxlegend">
+          <span><i class="d user"></i>User acts</span>
+          <span><i class="d mara"></i>MARA acts</span>
+          <span><i class="d both"></i>Shared decision</span>
+          <span><i class="d edge"></i>Recovery path</span>
+        </div>
+      </div>
+
+      <div class="fxscroller">
+      <div class="fxgutter" id="fxgutter" aria-hidden="true"></div>
+      <div class="fxtrack" id="fxtrack">
+        <div class="fxlanes" id="fxlanes">
+          <svg class="fxwires" id="fxwires" aria-hidden="true"></svg>
+        </div>
+      </div>
+      </div>
+
+      <div class="fxdetail" id="fxdetail">
+        <div class="fxshot"><img id="fxImg" src="assets/today.webp" alt=""></div>
+        <div class="fxmeta">
+          <div class="fxstep"><span id="fxPhase" class="tiny">Daily loop</span><span id="fxIdx" class="mono">01 / 22</span></div>
+          <h3 class="h3" id="fxTitle">Today</h3>
+          <p id="fxBody">Select a stop on the map.</p>
+          <div class="fxrows">
+            <div class="fxrow"><span class="tiny">User does</span><span id="fxUser">&mdash;</span></div>
+            <div class="fxrow"><span class="tiny">MARA does</span><span id="fxMara">&mdash;</span></div>
+            <div class="fxrow"><span class="tiny">Decision</span><span id="fxDec">&mdash;</span></div>
+            <div class="fxrow"><span class="tiny">If it fails</span><span id="fxFail">&mdash;</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cols c3 mt">
+      <div class="card"><div class="tiny">Branch 01</div>
+        <h4 class="h4" style="margin-top:10px">Plan &rarr; Create</h4>
+        <p style="margin-top:8px;font-size:15px">Any gap in the week opens the composer pre-filled with
+          MARA&rsquo;s idea for that slot, so the plan and the draft are never separate tasks.</p></div>
+      <div class="card"><div class="tiny">Branch 02</div>
+        <h4 class="h4" style="margin-top:10px">Create &rarr; Approve</h4>
+        <p style="margin-top:8px;font-size:15px">Anything MARA drafts enters the queue instead of the
+          calendar. Anything the owner writes skips it. The autonomy setting decides which.</p></div>
+      <div class="card"><div class="tiny">Branch 03</div>
+        <h4 class="h4" style="margin-top:10px">Failure &rarr; Reconnect</h4>
+        <p style="margin-top:8px;font-size:15px">A broken channel routes back into onboarding&rsquo;s
+          connect step rather than a dead-end error, and the queue it paused is listed by name.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ WIREFRAMES ══════════════ -->
+<section class="band dark" id="c11">
+  <div class="bloom v" style="width:600px;height:600px;right:-200px;top:-200px;opacity:.26"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">11</div>
+      <div class="right">
+        <div class="kicker">Wireframes · Low to high fidelity</div>
+        <h2 class="h2">Decide the <b>argument</b> first.<br>Decide the pixels <b>last.</b></h2>
+      </div>
+    </div>
+
+    <p class="lede">Every screen was argued in grey boxes before it was allowed any colour.
+      The low-fidelity stage is where the one-decision-per-screen principle was actually
+      enforced &mdash; it is very hard to hide a weak information hierarchy in a wireframe.</p>
+
+    <div class="wfgrid mt">
+      <div class="wf">
+        <div class="tiny">Lo-fi · Today</div>
+        <svg viewBox="0 0 420 272" class="wfsvg" role="img" aria-label="Low fidelity wireframe of the Today screen">
+          <rect x="0" y="0" width="420" height="272" rx="8" class="wfbg"/>
+          <rect x="10" y="10" width="72" height="252" rx="6" class="wfb"/>
+          <rect x="20" y="22" width="40" height="8" rx="4" class="wfl"/>
+          <rect x="20" y="46" width="52" height="7" rx="3" class="wfl2"/><rect x="20" y="62" width="52" height="7" rx="3" class="wfl2"/>
+          <rect x="20" y="78" width="52" height="7" rx="3" class="wfl2"/><rect x="20" y="94" width="52" height="7" rx="3" class="wfl2"/>
+          <rect x="20" y="118" width="52" height="7" rx="3" class="wfl2"/><rect x="20" y="134" width="52" height="7" rx="3" class="wfl2"/>
+          <rect x="92" y="10" width="318" height="26" rx="6" class="wfb"/>
+          <rect x="92" y="46" width="200" height="14" rx="4" class="wfl"/>
+          <rect x="92" y="66" width="140" height="7" rx="3" class="wfl2"/>
+          <rect x="92" y="84" width="318" height="26" rx="6" class="wfacc"/>
+          <rect x="92" y="120" width="196" height="76" rx="6" class="wfb"/>
+          <rect x="102" y="132" width="52" height="7" rx="3" class="wfl2"/>
+          <rect x="102" y="148" width="54" height="38" rx="4" class="wfl3"/><rect x="164" y="148" width="54" height="38" rx="4" class="wfl3"/><rect x="226" y="148" width="52" height="38" rx="4" class="wfl3"/>
+          <rect x="298" y="120" width="112" height="76" rx="6" class="wfb"/>
+          <rect x="306" y="130" width="42" height="7" rx="3" class="wfl2"/>
+          <rect x="306" y="146" width="96" height="14" rx="4" class="wfl3"/><rect x="306" y="166" width="96" height="14" rx="4" class="wfl3"/>
+          <rect x="92" y="206" width="196" height="56" rx="6" class="wfb"/>
+          <rect x="298" y="206" width="112" height="56" rx="6" class="wfb"/>
+        </svg>
+        <div class="cap"><b>Round 3.</b> The briefing line sat below the charts. Testing showed people
+          read the numbers and left before reaching the one sentence that told them what to do.</div>
+      </div>
+      <div class="wfarrow">&rarr;</div>
+      <div class="wf">
+        <div class="tiny" style="color:#C9C1FF">Hi-fi · Today</div>
+        <div class="shot" style="margin-top:12px"><img src="assets/today.webp" alt="Final Today screen" loading="lazy"></div>
+        <div class="cap"><b>Shipped.</b> The alert band moved above the fold and the charts moved below it.
+          Everything else about the layout survived the wireframe unchanged.</div>
+      </div>
+    </div>
+
+    <div class="cols c3 mt-l">
+      <div class="card">
+        <div class="tiny">Lo-fi · Compose</div>
+        <svg viewBox="0 0 300 200" class="wfsvg" role="img" aria-label="Low fidelity wireframe of the composer">
+          <rect x="0" y="0" width="300" height="200" rx="8" class="wfbg"/>
+          <rect x="12" y="12" width="168" height="14" rx="4" class="wfl"/>
+          <rect x="12" y="36" width="168" height="62" rx="6" class="wfb"/>
+          <rect x="12" y="106" width="52" height="24" rx="12" class="wfl3"/><rect x="70" y="106" width="52" height="24" rx="12" class="wfl3"/><rect x="128" y="106" width="52" height="24" rx="12" class="wfl3"/>
+          <rect x="12" y="140" width="168" height="48" rx="6" class="wfb"/>
+          <rect x="192" y="12" width="96" height="140" rx="6" class="wfb"/>
+          <rect x="192" y="162" width="96" height="26" rx="13" class="wfacc"/>
+        </svg>
+        <p style="margin-top:14px;font-size:15px">Channel chips moved above the caption field once
+          testing showed people wrote first and chose channels after &mdash; which is the wrong order
+          when every channel has different rules.</p>
+      </div>
+      <div class="card">
+        <div class="tiny">Lo-fi · Approvals</div>
+        <svg viewBox="0 0 300 200" class="wfsvg" role="img" aria-label="Low fidelity wireframe of the approvals queue">
+          <rect x="0" y="0" width="300" height="200" rx="8" class="wfbg"/>
+          <rect x="12" y="12" width="120" height="12" rx="4" class="wfl"/>
+          <rect x="12" y="34" width="176" height="34" rx="6" class="wfb"/>
+          <rect x="12" y="74" width="176" height="34" rx="6" class="wfb"/>
+          <rect x="12" y="114" width="176" height="34" rx="6" class="wfb"/>
+          <rect x="12" y="156" width="80" height="22" rx="11" class="wfacc"/>
+          <rect x="100" y="156" width="88" height="22" rx="11" class="wfl3"/>
+          <rect x="200" y="12" width="88" height="166" rx="6" class="wfb"/>
+        </svg>
+        <p style="margin-top:14px;font-size:15px">A list with a persistent preview beat a modal in
+          every round. Reviewers wanted to see the next item without losing the one in front of them.</p>
+      </div>
+      <div class="card">
+        <div class="tiny">Lo-fi · Calendar</div>
+        <svg viewBox="0 0 300 200" class="wfsvg" role="img" aria-label="Low fidelity wireframe of the calendar">
+          <rect x="0" y="0" width="300" height="200" rx="8" class="wfbg"/>
+          <rect x="12" y="12" width="96" height="12" rx="4" class="wfl"/>
+          <rect x="12" y="34" width="38" height="146" rx="6" class="wfb"/><rect x="56" y="34" width="38" height="146" rx="6" class="wfb"/>
+          <rect x="100" y="34" width="38" height="146" rx="6" class="wfb"/><rect x="144" y="34" width="38" height="146" rx="6" class="wfacc"/>
+          <rect x="188" y="34" width="38" height="146" rx="6" class="wfb"/><rect x="232" y="34" width="38" height="146" rx="6" class="wfb"/>
+          <rect x="18" y="52" width="26" height="18" rx="4" class="wfl3"/><rect x="62" y="52" width="26" height="18" rx="4" class="wfl3"/>
+          <rect x="150" y="52" width="26" height="18" rx="4" class="wfl3"/><rect x="150" y="76" width="26" height="18" rx="4" class="wfl3"/>
+        </svg>
+        <p style="margin-top:14px;font-size:15px">Day columns beat a month grid for the primary view.
+          The people we interviewed think in weeks, and a month of dots told them nothing actionable.</p>
+      </div>
+    </div>
+
+    <div class="card mt" style="background:transparent;border-style:dashed">
+      <div class="tiny">What the low-fidelity stage caught</div>
+      <div class="cols c3 mt-s" style="gap:30px">
+        <p style="font-size:15px"><b style="color:#F7F8FB">Hierarchy errors.</b> Three screens had two
+          competing primary actions. Visible instantly in grey, invisible once the gradient was on the button.</p>
+        <p style="font-size:15px"><b style="color:#F7F8FB">Missing states.</b> Wireframing every state
+          before any visual pass is what produced a states sheet with no gaps at handoff.</p>
+        <p style="font-size:15px"><b style="color:#F7F8FB">A whole screen that wasn&rsquo;t needed.</b> A separate
+          &ldquo;AI settings&rdquo; page collapsed into one question inside setup. Cost: one afternoon of boxes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 10 ONBOARDING ══════════════ -->
+<section class="band light" id="c12">
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">12</div>
+      <div class="right">
+        <div class="kicker">Design · Onboarding</div>
+        <h2 class="h2">Setup is an <b>interview,</b><br>not a form.</h2>
+      </div>
+    </div>
+
+    <div class="split">
+      <div class="sticky">
+        <p>The research said people would trade time for output they trusted. So setup
+          stopped apologising for its length and started earning it: eight steps, each one
+          visibly feeding the thing that writes.</p>
+        <p class="mt-s">Every step is skippable and every answer is editable later from
+          Settings → Brand profile. Nothing asked here is asked again.</p>
+        <div class="chips mt-s">
+          <span class="chip">8 steps</span><span class="chip">~9 min median</span>
+          <span class="chip">Skip always visible</span><span class="chip">Progress persisted</span>
+        </div>
+      </div>
+      <div>
+        <div class="plate-l">
+          <div class="shot"><img src="assets/setup-1.webp" alt="Voom setup step 1, channel connection" loading="lazy"></div>
+          <div class="cap"><b>Step 1 · Your channels.</b> Connection is deferred, not demanded — each card
+            states exactly what publishing to that platform will mean later.</div>
+        </div>
+
+        <div class="cols c2 mt">
+          <div><div class="shot"><img src="assets/setup-4.webp" alt="Setup step 4, audience" loading="lazy"></div>
+            <div class="cap"><b>04 · Who you serve.</b> Audience in their own words, not a dropdown of segments.</div></div>
+          <div><div class="shot"><img src="assets/setup-5.webp" alt="Setup step 5, business" loading="lazy"></div>
+            <div class="cap"><b>05 · Your business.</b> What you sell, and what makes someone choose you.</div></div>
+          <div><div class="shot"><img src="assets/setup-6.webp" alt="Setup step 6, budget and pace" loading="lazy"></div>
+            <div class="cap"><b>06 · Budget and pace.</b> Sets the weekly volume MARA will propose.</div></div>
+          <div><div class="shot"><img src="assets/setup-8.webp" alt="Setup step 8, brand description" loading="lazy"></div>
+            <div class="cap"><b>08 · Describe your brand.</b> The voice sample every draft is measured against.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-l split">
+      <div class="sticky">
+        <div class="pill"><i></i>The pivotal step</div>
+        <h3 class="h3 mt-s">Step 2 decides how<br>the product feels.</h3>
+        <p class="mt-s">Fourteen AI settings collapsed into one question asked in plain language
+          at the moment people are thinking about it: how much should MARA do on its own?
+          Whatever they pick here is reversible, visible on Today, and never changed silently.</p>
+      </div>
+      <div class="plate-l">
+        <div class="shot"><img src="assets/setup-2.webp" alt="Setup step 2, autonomy level" loading="lazy"></div>
+        <div class="cap"><b>Step 2 · How much should MARA do.</b> Three positions — Draft only,
+          Draft and schedule, Full autopilot — each stating its consequence in a sentence.</div>
+      </div>
+    </div>
+
+    <div class="plate-l mt-l">
+      <div class="shot"><img src="assets/setup-done.webp" alt="Workspace ready" loading="lazy"></div>
+      <div class="cap"><b>Setup complete.</b> The reward for nine minutes: a workspace that already
+        has a week in it. The first thing the user sees is work, not an empty product.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 11 STRUCTURE ══════════════ -->
+<section class="band dark" id="c13">
+  <div class="bloom v" style="width:700px;height:700px;left:-220px;top:-220px;opacity:.3"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">13</div>
+      <div class="right">
+        <div class="kicker">Design · Structure</div>
+        <h2 class="h2">Four groups.<br>Twelve destinations.<br><b>One answer per screen.</b></h2>
+      </div>
+    </div>
+
+    <div class="cols c4">
+      <div class="card"><div class="tiny" style="color:#C9C1FF">Workspace</div>
+        <p style="margin-top:12px;font-size:15px">Today · Create · Calendar · Content · Performance</p>
+        <div class="rule" style="margin:16px 0;background:rgba(255,255,255,.14)"></div>
+        <div class="mono">The daily loop.</div></div>
+      <div class="card"><div class="tiny" style="color:#F5C4E4">Automation</div>
+        <p style="margin-top:12px;font-size:15px">MARA · Marketing Plan · Approvals · Automations</p>
+        <div class="rule" style="margin:16px 0;background:rgba(255,255,255,.14)"></div>
+        <div class="mono">Where the AI’s work is supervised.</div></div>
+      <div class="card"><div class="tiny" style="color:#CCEEF7">Manage</div>
+        <p style="margin-top:12px;font-size:15px">Channels · Campaigns · Contacts</p>
+        <div class="rule" style="margin:16px 0;background:rgba(255,255,255,.14)"></div>
+        <div class="mono">Longer-lived objects.</div></div>
+      <div class="card"><div class="tiny" style="color:#FFAA82">System</div>
+        <p style="margin-top:12px;font-size:15px">Settings · Plans &amp; billing</p>
+        <div class="rule" style="margin:16px 0;background:rgba(255,255,255,.14)"></div>
+        <div class="mono">Visited rarely, found instantly.</div></div>
+    </div>
+
+    <div class="mt-l persp">
+      <div class="shot"><img src="assets/today.webp" alt="Voom Today dashboard" loading="lazy"></div>
+    </div>
+    <div class="cap" style="margin-top:28px;max-width:72ch"><b>Today.</b> The only screen designed to be
+      opened without intent. It answers the Sunday question — what should I do — in the first
+      two hundred pixels, and keeps proof, plan and channel health in one glance below it.</div>
+
+    <div class="cols c3 mt-l">
+      <div><div class="shot"><img src="assets/plan-week.webp" alt="Marketing plan week view" loading="lazy"></div>
+        <div class="cap"><b>Marketing Plan.</b> MARA’s proposed week, editable before it ever becomes posts.</div></div>
+      <div><div class="shot"><img src="assets/calendar-day.webp" alt="Calendar day view" loading="lazy"></div>
+        <div class="cap"><b>Calendar · Day.</b> Clicking a day card opens its schedule in place, not a new page.</div></div>
+      <div><div class="shot"><img src="assets/content-all.webp" alt="Content library" loading="lazy"></div>
+        <div class="cap"><b>Content.</b> One library, four states — all, drafts, scheduled, published, archived.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 12 MARA ══════════════ -->
+<section class="band light" id="c14">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">14</div>
+      <div class="right">
+        <div class="kicker">AI · MARA</div>
+        <h2 class="h2">MARA is a <b>colleague,</b><br>not a chatbot.</h2>
+      </div>
+    </div>
+
+    <p class="lede">The hardest design problem in the product was not what MARA could do.
+      It was making its presence feel like help rather than supervision — available on every
+      screen, intrusive on none, and always answerable for what it just suggested.</p>
+
+    <div class="cols c3 mt">
+      <div class="card"><div class="tiny">Surface 01</div>
+        <h4 class="h4" style="margin-top:10px">The dock</h4>
+        <p style="margin-top:8px;font-size:15px">A single launcher, bottom right, on every screen.
+          Carries a count only when MARA has something waiting.</p></div>
+      <div class="card"><div class="tiny">Surface 02</div>
+        <h4 class="h4" style="margin-top:10px">Inline proposals</h4>
+        <p style="margin-top:8px;font-size:15px">Suggestions appear in the surface they affect —
+          a plan gap on Today, a caption in the composer — never only in chat.</p></div>
+      <div class="card"><div class="tiny">Surface 03</div>
+        <h4 class="h4" style="margin-top:10px">The hub</h4>
+        <p style="margin-top:8px;font-size:15px">A full page for the longer conversation:
+          what it did this week, what it’s planning, what it needs from you.</p></div>
+    </div>
+
+    <div class="split mt-l">
+      <div class="sticky">
+        <h3 class="h3">Three rules for<br>the AI&rsquo;s voice.</h3>
+        <div class="spine mt-s">
+          <div class="pstep"><div class="n">Rule 01</div><div class="h">It says why</div>
+            <p>&ldquo;Three slots open this week&rdquo; precedes &ldquo;shall I fill them.&rdquo; The reason comes
+              before the offer, every time.</p></div>
+          <div class="pstep"><div class="n">Rule 02</div><div class="h">It never claims certainty</div>
+            <p>Proposals are worded as proposals. Performance read-backs name their window
+              and never imply causation the data can’t carry.</p></div>
+          <div class="pstep" style="padding-bottom:0"><div class="n">Rule 03</div><div class="h">It accepts no</div>
+            <p>Declining a suggestion is a one-click path that teaches, not a dialog
+              that argues. Dismissals feed the voice profile.</p></div>
+        </div>
+      </div>
+      <div class="plate">
+        <div class="shot"><img src="assets/mara-chat.webp" alt="MARA conversation" loading="lazy"></div>
+        <div class="cap"><b>MARA in conversation.</b> Every reply ends in an action the user can take,
+          not a paragraph they have to act on themselves.</div>
+      </div>
+    </div>
+
+    <div class="cols c2 mt-l">
+      <div class="plate"><div class="shot"><img src="assets/mara-hub.webp" alt="MARA hub" loading="lazy"></div>
+        <div class="cap"><b>MARA hub.</b> The AI’s own page — activity, pending decisions, and the week it has planned.</div></div>
+      <div class="plate"><div class="shot"><img src="assets/automation.webp" alt="Automation modes" loading="lazy"></div>
+        <div class="cap"><b>Automations.</b> The autonomy dial from setup, now with a log of
+          everything it has done under that permission.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 13 TRUST ══════════════ -->
+<section class="band dark" id="c15">
+  <div class="bloom c" style="width:560px;height:560px;right:-200px;bottom:-180px;opacity:.22"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">15</div>
+      <div class="right">
+        <div class="kicker">AI · Trust</div>
+        <h2 class="h2">Trust is built<br>in the <b>failure states.</b></h2>
+      </div>
+    </div>
+
+    <div class="quote" style="max-width:none">
+      <span class="gl">&ldquo;</span>
+      <blockquote style="max-width:26ch">I’ll forgive a bad caption. I won’t forgive finding out three
+        days later that nothing posted.</blockquote>
+      <cite>P14 · Clinic group marketing lead · Abu Dhabi</cite>
+    </div>
+
+    <div class="cols c2 mt-l">
+      <div class="plate"><div class="shot"><img src="assets/approvals.webp" alt="Approval queue" loading="lazy"></div>
+        <div class="cap"><b>Approvals.</b> The product’s highest-traffic screen. Batch review,
+          per-channel preview, and a visible record of who approved what.</div></div>
+      <div class="plate"><div class="shot"><img src="assets/channels-failed.webp" alt="Channel connection failed" loading="lazy"></div>
+        <div class="cap"><b>Connection failed.</b> Names the platform, the cause and the fix.
+          No generic error, no silent retry, no post lost without a trace.</div></div>
+    </div>
+
+    <div class="cols c4 mt">
+      <div class="card"><div class="tiny" style="color:#79D9BB">Connected</div>
+        <p style="margin-top:10px;font-size:15px">Token valid, publishing confirmed by the platform.</p></div>
+      <div class="card"><div class="tiny" style="color:#FFAA82">Expiring</div>
+        <p style="margin-top:10px;font-size:15px">Counted down in days, surfaced on Today before it breaks.</p></div>
+      <div class="card"><div class="tiny" style="color:#E5694A">Failed</div>
+        <p style="margin-top:10px;font-size:15px">Queue paused for that channel, affected posts listed by name.</p></div>
+      <div class="card"><div class="tiny">Not connected</div>
+        <p style="margin-top:10px;font-size:15px">Plan and draft freely; publishing is simply unavailable.</p></div>
+    </div>
+
+    <div class="cols c2 mt-l">
+      <div class="plate"><div class="shot"><img src="assets/create-errors.webp" alt="Composer validation errors" loading="lazy"></div>
+        <div class="cap"><b>Validation.</b> Per-channel rules checked before scheduling —
+          caption length, aspect ratio, link policy — each error naming the channel it belongs to.</div></div>
+      <div class="plate"><div class="shot"><img src="assets/create-preview.webp" alt="Per-channel preview" loading="lazy"></div>
+        <div class="cap"><b>Preview per channel.</b> One post, rendered as each platform will actually
+          show it, so “approve” means something concrete.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 14 TYPE & COLOUR ══════════════ -->
+<section class="band light" id="c16">
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">16</div>
+      <div class="right">
+        <div class="kicker">System</div>
+        <h2 class="h2">One typeface.<br>Fourteen colours.<br><b>Two gradient angles.</b></h2>
+      </div>
+    </div>
+
+    <div class="specimen" style="font-weight:200">Aa</div>
+    <div style="display:flex;flex-wrap:wrap;gap:34px;align-items:baseline;margin-top:18px;
+         border-top:1px solid var(--line);padding-top:22px">
+      <div><div class="tiny">Family</div><div class="h4" style="margin-top:6px">Outfit</div></div>
+      <div><div class="tiny">Weights in use</div><div class="h4" style="margin-top:6px">200 · 300 · 400 · 500 · 600 · 700</div></div>
+      <div><div class="tiny">Display tracking</div><div class="h4" style="margin-top:6px">−4.5%</div></div>
+      <div><div class="tiny">Body</div><div class="h4" style="margin-top:6px">16 / 1.7</div></div>
+      <div><div class="tiny">Numerals</div><div class="h4" style="margin-top:6px">Tabular in all data</div></div>
+    </div>
+
+    <p class="lede mt">A single geometric sans carries the whole product. The contrast that would
+      normally come from a second family comes instead from scale and weight — 300 at display size
+      against 600 at eighteen pixels — which keeps the system light and the voice consistent
+      from a marketing page to a table cell.</p>
+
+    <div class="mt-l">
+      <div class="eyebrow"><span class="dot"></span>Core palette</div>
+      <div class="swgrid mt-s">
+        <div class="sw"><div class="b" style="background:#7047FF"></div><div class="l">Violet<br>7047FF</div></div>
+        <div class="sw"><div class="b" style="background:#D940E9"></div><div class="l">Magenta<br>D940E9</div></div>
+        <div class="sw"><div class="b" style="background:#C9C1FF"></div><div class="l">Lavender<br>C9C1FF</div></div>
+        <div class="sw"><div class="b" style="background:#F5C4E4"></div><div class="l">Pink<br>F5C4E4</div></div>
+        <div class="sw"><div class="b" style="background:#CCEEF7"></div><div class="l">Cyan<br>CCEEF7</div></div>
+        <div class="sw"><div class="b" style="background:#79D9BB"></div><div class="l">Mint<br>79D9BB</div></div>
+        <div class="sw"><div class="b" style="background:#FFAA82"></div><div class="l">Coral<br>FFAA82</div></div>
+        <div class="sw"><div class="b" style="background:#080A12"></div><div class="l">Midnight<br>080A12</div></div>
+        <div class="sw"><div class="b" style="background:#121421"></div><div class="l">Deep navy<br>121421</div></div>
+        <div class="sw"><div class="b" style="background:#1F1434"></div><div class="l">Active<br>1F1434</div></div>
+        <div class="sw"><div class="b" style="background:#21BDEA"></div><div class="l">Sky<br>21BDEA</div></div>
+        <div class="sw"><div class="b" style="background:#E5694A"></div><div class="l">Ember<br>E5694A</div></div>
+        <div class="sw"><div class="b" style="background:#F7F8FB;border-bottom:1px solid #E3E5EC"></div><div class="l">Soft white<br>F7F8FB</div></div>
+        <div class="sw"><div class="b" style="background:#555F73"></div><div class="l">Text 2<br>555F73</div></div>
+      </div>
+    </div>
+
+    <div class="cols c3 mt">
+      <div class="card"><div class="b" style="height:92px;border-radius:12px;background:linear-gradient(135deg,#7047FF,#D940E9)"></div>
+        <div class="h4" style="margin-top:16px">Brand gradient · 135°</div>
+        <p style="margin-top:8px;font-size:15px">Blocks, primary buttons, the active nav item. Capped at ten percent of a screen.</p></div>
+      <div class="card"><div class="b" style="height:92px;border-radius:12px;background:linear-gradient(110deg,#CCEEF7,#C9C1FF,#F5C4E4)"></div>
+        <div class="h4" style="margin-top:16px">Pastel aurora · 110°</div>
+        <p style="margin-top:8px;font-size:15px">Strips, onboarding backgrounds, empty-state illustration fields.</p></div>
+      <div class="card"><div class="b" style="height:92px;border-radius:12px;background:radial-gradient(ellipse at 50% 30%,#1F1434,#121421 50%,#080A12 85%)"></div>
+        <div class="h4" style="margin-top:16px">Hero glow</div>
+        <p style="margin-top:8px;font-size:15px">Dark-theme page wash and plate backgrounds. The only radial in the system.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ RESPONSIVE ══════════════ -->
+<section class="band dark" id="c17">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">17</div>
+      <div class="right">
+        <div class="kicker">Responsive</div>
+        <h2 class="h2">Desktop plans.<br>Mobile <b>decides.</b></h2>
+      </div>
+    </div>
+
+    <p class="lede">The companion is not the product shrunk. Shadowing showed phones are used for exactly
+      two things &mdash; approving something while away from a desk, and posting something in the moment &mdash;
+      so those two paths got full-fidelity mobile layouts and the rest degrades gracefully.</p>
+
+    <div class="cols c4 mt">
+      <div class="card"><div class="tiny" style="color:#C9C1FF">≥ 1280</div>
+        <h4 class="h4" style="margin-top:10px">Desktop</h4>
+        <p style="margin-top:8px;font-size:15px">248px rail, 72px top bar, three content columns.
+          The full product.</p></div>
+      <div class="card"><div class="tiny" style="color:#CCEEF7">1024 – 1279</div>
+        <h4 class="h4" style="margin-top:10px">Small desktop</h4>
+        <p style="margin-top:8px;font-size:15px">Rail collapses to 72px icons. Right column drops
+          below the main one.</p></div>
+      <div class="card"><div class="tiny" style="color:#F5C4E4">768 – 1023</div>
+        <h4 class="h4" style="margin-top:10px">Tablet</h4>
+        <p style="margin-top:8px;font-size:15px">Rail becomes a drawer. Two columns. Tables become
+          stacked record cards.</p></div>
+      <div class="card"><div class="tiny" style="color:#FFAA82">&lt; 768</div>
+        <h4 class="h4" style="margin-top:10px">Mobile</h4>
+        <p style="margin-top:8px;font-size:15px">Bottom tab bar, single column, 44px minimum targets,
+          MARA as a full-height sheet.</p></div>
+    </div>
+
+    <div class="split mt-l" style="grid-template-columns:1fr minmax(0,440px);gap:56px">
+      <div>
+        <div class="shot"><img src="assets/today.webp" alt="Today on desktop" loading="lazy"></div>
+        <div class="cap"><b>Desktop · Today.</b> Three columns, because a planning surface earns the density.</div>
+      </div>
+      <div class="plate" style="padding:22px">
+        <div class="shot" style="max-width:300px;margin:0 auto"><img src="assets/mobile-compose.webp" alt="Compose on mobile" loading="lazy"></div>
+        <div class="cap" style="text-align:center"><b>Mobile · Compose.</b> One column, thumb-reachable actions.</div>
+      </div>
+    </div>
+
+    <div class="cols c3 mt-l">
+      <div class="card"><div class="tiny">Rule 01</div>
+        <h4 class="h4" style="margin-top:10px">Nothing is mobile-only</h4>
+        <p style="margin-top:8px;font-size:15px">Every action available on a phone exists on desktop.
+          The reverse is not true, and that asymmetry is deliberate.</p></div>
+      <div class="card"><div class="tiny">Rule 02</div>
+        <h4 class="h4" style="margin-top:10px">Tables never scroll sideways</h4>
+        <p style="margin-top:8px;font-size:15px">Below 1024 every table becomes a stack of record cards
+          with the same fields in the same order.</p></div>
+      <div class="card"><div class="tiny">Rule 03</div>
+        <h4 class="h4" style="margin-top:10px">Approval is one thumb</h4>
+        <p style="margin-top:8px;font-size:15px">Approve, edit and reject sit inside the bottom third
+          of the screen on every phone size the system supports.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ 15 DARK + STATES ══════════════ -->
+<section class="band light" id="c18">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">18</div>
+      <div class="right">
+        <div class="kicker">System · Theming</div>
+        <h2 class="h2">Dark theme is<br><b>generated,</b> not redrawn.</h2>
+      </div>
+    </div>
+
+    <div class="split" style="grid-template-columns:1fr 1fr;gap:56px">
+      <div>
+        <p>Seventy-one screens in two themes is a hundred and forty-two chances to drift.
+          So the dark theme isn’t a second set of files — it’s a role-aware transform over the
+          light one: surfaces, borders, text ranks and gradient stops each mapped by what they
+          <i>are</i>, not by their hex value.</p>
+        <p class="mt-s">Contrast is measured rather than eyeballed. Every text node is checked
+          against its computed background on every build; the remaining exceptions are
+          deliberate and enumerated — placeholders, disabled demos, and brand logos on
+          their own platform colours.</p>
+        <div class="chips mt-s">
+          <span class="chip">Role-mapped tokens</span><span class="chip">WCAG AA checked per build</span>
+          <span class="chip">Two angles enforced</span><span class="chip">10% accent ceiling</span>
+        </div>
+      </div>
+      <div class="plate">
+        <div class="shot"><img src="assets/performance.webp" alt="Performance dark" loading="lazy"></div>
+        <div class="cap"><b>Performance.</b> Charts re-stop their gradients against the dark wash
+          rather than inverting them, so the trend line keeps the same visual weight in both themes.</div>
+      </div>
+    </div>
+
+    <div class="cols c3 mt-l">
+      <div class="plate" style="padding:18px"><div class="shot"><img src="assets/campaigns.webp" alt="Campaigns dark" loading="lazy"></div>
+        <div class="cap"><b>Campaigns.</b> Tables keep one border rank in both themes.</div></div>
+      <div class="plate" style="padding:18px"><div class="shot"><img src="assets/settings-mara.webp" alt="Settings MARA dark" loading="lazy"></div>
+        <div class="cap"><b>Settings · MARA.</b> Twelve panes, one layout grammar.</div></div>
+      <div class="plate" style="padding:18px"><div class="shot"><img src="assets/plans.webp" alt="Plans dark" loading="lazy"></div>
+        <div class="cap"><b>Plans.</b> The only screen allowed the full gradient block.</div></div>
+    </div>
+
+    <div class="mt-l">
+      <div class="eyebrow"><span class="dot"></span>Component states</div>
+      <div class="plate mt-s"><div class="shot"><img src="assets/states.webp" alt="Component states sheet" loading="lazy"></div></div>
+      <div class="cap"><b>States sheet.</b> Default, hover, active, focus, disabled, loading and error
+        drawn once for every interactive component, and used as the contract for handoff.</div>
+    </div>
+
+    <div class="cols c2 mt-l">
+      <div class="plate"><div class="shot" style="max-width:420px;margin:0 auto"><img src="assets/mobile-compose.webp" alt="Mobile compose" loading="lazy"></div>
+        <div class="cap" style="text-align:center"><b>Mobile · Compose.</b> The companion does the two things people do away from a desk: approve, and post in the moment.</div></div>
+      <div class="plate"><div class="shot" style="max-width:420px;margin:0 auto"><img src="assets/mobile-empty.webp" alt="Mobile empty" loading="lazy"></div>
+        <div class="cap" style="text-align:center"><b>Mobile · Empty.</b> Even the empty state proposes — it offers MARA’s next three ideas rather than a plus button.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ PROTOTYPE & HANDOFF ══════════════ -->
+<section class="band dark" id="c19">
+  <div class="bloom m" style="width:620px;height:620px;left:-200px;top:-200px;opacity:.26"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">19</div>
+      <div class="right">
+        <div class="kicker">Prototype &amp; handoff</div>
+        <h2 class="h2">Clickable before<br>it was <b>buildable.</b></h2>
+      </div>
+    </div>
+
+    <div class="split">
+      <div class="sticky">
+        <p>Five rounds of testing ran on a clickable prototype rather than a deck. Every flow on the
+          map above is wired end to end, including the ones people are supposed to fail: an expired
+          token, a caption over the limit, a rejected post going back to drafts.</p>
+        <p class="mt-s">Handoff shipped as the prototype plus a state-complete component sheet, so
+          engineering never had to infer a behaviour from a static frame.</p>
+        <div class="chips mt-s">
+          <span class="chip">5 test rounds</span><span class="chip">71 frames linked</span>
+          <span class="chip">Failure paths wired</span><span class="chip">Keyboard flows</span>
+        </div>
+      </div>
+      <div>
+        <div class="shot"><img src="assets/states.webp" alt="Component states sheet" loading="lazy"></div>
+        <div class="cap"><b>The handoff contract.</b> Default, hover, active, focus, disabled, loading
+          and error drawn once for every interactive component, with the focus ring, the selection
+          affordance and the status vocabulary specified rather than described.</div>
+      </div>
+    </div>
+
+    <div class="cols c4 mt-l">
+      <div class="card"><div class="stat" style="font-size:38px">71</div>
+        <div class="h4" style="margin-top:12px">frames</div>
+        <p style="margin-top:8px;font-size:15px">Every screen in both themes, linked rather than listed.</p></div>
+      <div class="card"><div class="stat" style="font-size:38px">22</div>
+        <div class="h4" style="margin-top:12px">flows wired</div>
+        <p style="margin-top:8px;font-size:15px">Including nine that end in an error on purpose.</p></div>
+      <div class="card"><div class="stat" style="font-size:38px">7</div>
+        <div class="h4" style="margin-top:12px">states per component</div>
+        <p style="margin-top:8px;font-size:15px">No component shipped with an undrawn state.</p></div>
+      <div class="card"><div class="stat" style="font-size:38px">0</div>
+        <div class="h4" style="margin-top:12px">one-off components</div>
+        <p style="margin-top:8px;font-size:15px">Everything on every screen traces to the library.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ MY CONTRIBUTION ══════════════ -->
+<section class="band light" id="c20">
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">20</div>
+      <div class="right">
+        <div class="kicker">Individual contribution</div>
+        <h2 class="h2">What I did,<br><b>and what I didn&rsquo;t.</b></h2>
+      </div>
+    </div>
+
+    <div class="narrow" style="margin:0">
+      <h3 class="display" style="font-size:clamp(26px,3.6vw,46px);max-width:24ch">
+        Sole product designer. I ran the research, drew every screen,
+        and built the <em>system that keeps them honest.</em>
+      </h3>
+    </div>
+
+    <div class="scan mt-l">
+      <div class="srow head"><span>Area</span><span>What I did</span><span>Who else was involved</span><span>Ownership</span></div>
+      <div class="srow"><div class="nm">Research</div>
+        <span>Wrote the screener and guide, ran all 23 interviews and 11 shadowing sessions, did the affinity mapping</span>
+        <span>Founding engineer sat in on synthesis</span><span class="mono">Led</span></div>
+      <div class="srow"><div class="nm">Strategy</div>
+        <span>Reframed the brief from scheduler to supervised operator and defended it with the research</span>
+        <span>Founder signed off on the pivot</span><span class="mono">Led</span></div>
+      <div class="srow"><div class="nm">IA &amp; flows</div>
+        <span>Four-group navigation, all 22 flows including every failure path</span>
+        <span>&mdash;</span><span class="mono">Sole</span></div>
+      <div class="srow"><div class="nm">Wireframes &amp; UI</div>
+        <span>Low-fidelity exploration and all 71 final screens in both themes</span>
+        <span>&mdash;</span><span class="mono">Sole</span></div>
+      <div class="srow"><div class="nm">Design system</div>
+        <span>Token set, component library, states sheet, the role-aware dark-theme transform and its contrast checks</span>
+        <span>&mdash;</span><span class="mono">Sole</span></div>
+      <div class="srow"><div class="nm">AI interaction</div>
+        <span>MARA&rsquo;s surfaces, the autonomy model, and the voice rules every generated string follows</span>
+        <span>Engineer scoped what the model could reliably do</span><span class="mono">Led</span></div>
+      <div class="srow"><div class="nm">Testing</div>
+        <span>Built the prototype, ran five rounds, wrote up findings and the changes they forced</span>
+        <span>&mdash;</span><span class="mono">Sole</span></div>
+      <div class="srow"><div class="nm">Handoff</div>
+        <span>Prototype, component contract, and the annotated spec engineering built from</span>
+        <span>Two engineers implemented</span><span class="mono">Led</span></div>
+      <div class="srow"><div class="nm">Brand identity</div>
+        <span>Applied and extended an existing mark and palette into a product system</span>
+        <span>Wordmark predates the project</span><span class="mono">Extended</span></div>
+      <div class="srow"><div class="nm">Copywriting</div>
+        <span>Every string in the product, including MARA&rsquo;s wording and all error text</span>
+        <span>&mdash;</span><span class="mono">Sole</span></div>
+    </div>
+
+    <div class="cols c3 mt-l">
+      <div class="card"><div class="tiny">Hardest call</div>
+        <h4 class="h4" style="margin-top:10px">Making setup longer</h4>
+        <p style="margin-top:8px;font-size:15px">Arguing for eight onboarding steps against a team that
+          wanted three. The evidence was that trust in the output, not time to first screen, was the
+          thing that decided whether anyone came back.</p></div>
+      <div class="card"><div class="tiny">Biggest cut</div>
+        <h4 class="h4" style="margin-top:10px">The AI settings page</h4>
+        <p style="margin-top:8px;font-size:15px">Fourteen tuning controls I had already designed,
+          deleted after one round of testing in which not a single participant touched any of them.</p></div>
+      <div class="card"><div class="tiny">What I&rsquo;d own more of</div>
+        <h4 class="h4" style="margin-top:10px">Evaluation</h4>
+        <p style="margin-top:8px;font-size:15px">I designed the AI&rsquo;s surfaces but not a way to measure
+          whether its suggestions were any good over time. That belongs in the design, and it isn&rsquo;t there yet.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 16 VERIFIED ══════════════ -->
+<section class="band dark" id="c21">
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">21</div>
+      <div class="right">
+        <div class="kicker">Outcome</div>
+        <h2 class="h2">What we actually<br><b>verified.</b></h2>
+      </div>
+    </div>
+
+    <p class="lede">The product has not shipped to general availability, so these are
+      usability-test results from the final two rounds with returning participants —
+      not business metrics. Stated as what they are.</p>
+
+    <div class="cols c3 mt">
+      <div class="card"><div class="stat">34 → 6</div>
+        <div class="h4" style="margin-top:14px">minutes to a planned week</div>
+        <p style="margin-top:8px;font-size:15px">Median, from opening the product to a week
+          of content approved and scheduled. n=12, round five.</p>
+        <div class="bar"><i style="width:82%"></i></div></div>
+      <div class="card"><div class="stat">11/12</div>
+        <div class="h4" style="margin-top:14px">completed setup unassisted</div>
+        <p style="margin-top:8px;font-size:15px">The twelfth stopped at step 7 and resumed
+          later from the saved progress — which is the designed behaviour.</p>
+        <div class="bar"><i style="width:92%"></i></div></div>
+      <div class="card"><div class="stat">9/12</div>
+        <div class="h4" style="margin-top:14px">raised autonomy after a week</div>
+        <p style="margin-top:8px;font-size:15px">Moved from Draft only to Draft and schedule
+          once they had seen what MARA produced. None moved it back.</p>
+        <div class="bar"><i style="width:75%"></i></div></div>
+    </div>
+
+    <div class="cols c2 mt">
+      <div class="card" style="background:transparent;border-style:dashed">
+        <div class="tiny">Qualitative signal</div>
+        <h4 class="h4" style="margin-top:12px">“It already did the week” was said unprompted by seven of twelve</h4>
+        <p style="margin-top:10px;font-size:15px">The pre-filled first session was the single most
+          commented-on moment in testing — more than the AI, the design or the speed.</p>
+      </div>
+      <div class="card" style="background:transparent;border-style:dashed">
+        <div class="tiny">Design system</div>
+        <h4 class="h4" style="margin-top:12px">71 screens · 2 themes · 1 token set · 0 one-off components</h4>
+        <p style="margin-top:10px;font-size:15px">Handoff shipped as a clickable prototype plus a
+          state-complete component sheet, so engineering never had to infer a behaviour.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ 17 STILL OPEN ══════════════ -->
+<section class="band light" id="c22">
+  <div class="bloom m" style="width:600px;height:600px;left:-200px;bottom:-240px;opacity:.24"></div>
+  <div class="wrap">
+    <div class="chap">
+      <div class="chapno">22</div>
+      <div class="right">
+        <div class="kicker">Honest</div>
+        <h2 class="h2">What I’d still<br><b>argue about.</b></h2>
+      </div>
+    </div>
+
+    <ol class="jtbd">
+      <li><div class="q">Setup steps 3 and 7 are close enough to feel like a repeat.</div>
+        <p>Both circle brand voice and channel tone. In testing nobody complained, but two people
+          paused. They should merge, or step 7 should visibly build on step 3's answer.</p></li>
+      <li><div class="q">Arabic is designed for and not yet designed in.</div>
+        <p>The system reserves RTL and the research covered bilingual accounts, but no screen has
+          been laid out in Arabic. Until it has, the GCC claim is only half earned.</p></li>
+      <li><div class="q">Mobile is specified, not finished.</div>
+        <p>Three screens exist against a dozen the companion will need. The approval loop is the
+          right place to start — the rest is unproven.</p></li>
+      <li><div class="q">“Full autopilot” has no earned-trust gate.</div>
+        <p>Research said autonomy should be granted over time. The product lets you pick it on day one.
+          A track-record threshold before that mode unlocks is the change I’d make next.</p></li>
+      <li><div class="q">We never tested what happens when MARA is wrong in public.</div>
+        <p>Recovery from a published post the owner disagrees with is the trust moment the
+          whole design rests on, and it is the one state no round has covered.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ══════════════ OUTRO ══════════════ -->
+<section class="band dark" style="padding:0;min-height:86vh;display:flex;align-items:center">
+  <div class="bloom v" style="width:800px;height:800px;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.3"></div>
+  <div class="grid-bg"></div>
+  <div class="wrap" style="text-align:center;padding:120px 0">
+    <img src="assets/mark.png" alt="" style="width:40px;margin:0 auto">
+    <div class="hollow" style="margin-top:40px">THANK YOU</div>
+    <p class="lede" style="margin:34px auto 0;color:#AEB7C8;max-width:46ch">
+      Voom &amp; MARA — research, product design and design system.
+      Seventy-one screens, two themes, one argument: the small team doesn’t
+      need more software. It needs a decision it can trust.
+    </p>
+    <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:42px">
+      <span class="pill"><i></i>Research</span>
+      <span class="pill"><i style="background:#D940E9"></i>Product design</span>
+      <span class="pill"><i style="background:#21BDEA"></i>Design system</span>
+      <span class="pill"><i style="background:#79D9BB"></i>Handoff</span>
+    </div>
+  </div>
+</section>

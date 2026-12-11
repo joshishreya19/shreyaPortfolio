@@ -1,0 +1,696 @@
+/* ---------- Tokens ---------- */
+.home {
+  --bg: #f3f3f1;
+  --surface: #ffffff;
+  --ink: #121212;
+  --ink-2: #2a2a2a;
+  --muted: #5f5f5f;
+  --muted-2: #6b6b6b;
+  --line: #e6e6e2;
+  --accent: #2348f2;
+  --radius-lg: 28px;
+  --radius-md: 22px;
+  --gutter: max(3vw, 16px);
+
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.home *,
+.home *::before,
+.home *::after {
+  box-sizing: border-box;
+}
+
+.home a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.home a:hover {
+  color: var(--accent);
+}
+
+.home a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+
+/* content-box so the 1360px max width excludes the side gutters, as on the canvas */
+.home__main,
+.footer__inner,
+.footer__copy {
+  box-sizing: content-box;
+}
+
+.home__main {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 32px var(--gutter) 24px;
+}
+
+/* ---------- Bento grid ---------- */
+.bento {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 2fr 1fr 1fr 1.15fr;
+  grid-template-rows: 290px 290px 84px;
+  grid-template-areas:
+    "intro t1   t2   about"
+    "intro t3   t3   about"
+    "intro mail mail about";
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  min-width: 0;
+}
+
+/* ---------- Intro card ---------- */
+.intro {
+  grid-area: intro;
+  position: relative;
+  overflow: hidden;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.intro__person {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.intro__avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: none;
+}
+
+.intro__name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.intro__role {
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.intro__statement {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: 31px;
+  line-height: 1.38;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--muted-2);
+}
+
+.intro__statement b {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.intro__location {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  font-size: 16px;
+  color: var(--ink-2);
+}
+
+.intro__deco {
+  position: absolute;
+  right: -70px;
+  bottom: -80px;
+  width: 230px;
+  height: 230px;
+  pointer-events: none;
+}
+
+/* ---------- Project tiles ---------- */
+.tile {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(18, 18, 18, 0.08);
+}
+
+.tile__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.tile__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tile__go {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--ink);
+  opacity: 0;
+  transform: translate(-6px, 6px);
+  transition: opacity 0.25s ease, transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.tile:hover .tile__go,
+.tile:focus-visible .tile__go {
+  opacity: 1;
+  transform: none;
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.tile__media {
+  display: block;
+  height: 118px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.tile__screen {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.tile:hover .tile__screen {
+  transform: scale(1.06);
+}
+
+.tile__phones {
+  display: flex;
+  justify-content: center;
+  gap: 6%;
+  height: 100%;
+  padding: 12px 6% 0;
+}
+
+.tile__phones img {
+  width: 30%;
+  max-width: 120px;
+  height: auto;
+  align-self: flex-start;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(18, 18, 18, 0.12);
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.tile:hover .tile__phones img {
+  transform: translateY(-6px);
+}
+
+.tile__screen--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #4a4a4a;
+}
+
+.tile__text {
+  margin-top: auto;
+}
+
+.tile__name {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.tile__meta {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ---------- Contact bar ---------- */
+.contact {
+  grid-area: mail;
+  border-radius: var(--radius-md);
+  padding: 14px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+}
+
+.contact__social {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.home a.contact__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.home a.contact__icon--in {
+  color: #0a66c2;
+}
+
+.home a.contact__icon--be {
+  color: #1769ff;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.home a.contact__icon:hover {
+  transform: translateY(-2px);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.home a.contact__icon--in:hover {
+  background: #0a66c2;
+}
+
+.home a.contact__icon--be:hover {
+  background: #1769ff;
+}
+
+.contact__email {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- About card ---------- */
+.about {
+  grid-area: about;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 14px 22px 22px;
+  background:
+    radial-gradient(90% 45% at 50% 0%, rgba(112, 71, 255, 0.12), transparent 70%),
+    var(--surface);
+}
+
+.about__link {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.about__photo {
+  width: 92px;
+  height: 92px;
+  margin-top: 8px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffffff;
+  box-shadow: 0 6px 18px rgba(18, 18, 18, 0.12);
+}
+
+.about__hi {
+  margin-top: 14px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.about__intro {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.about__facts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 18px 0 0;
+}
+
+.about__fact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about__fact-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  color: var(--ink-2);
+}
+
+.about__fact dt {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.about__fact dd {
+  margin: 1px 0 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.about__tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 18px 0 20px;
+  padding: 0;
+}
+
+.about__tags li {
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: var(--bg);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.home a.about__story {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  margin-top: auto;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home a.about__story:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(18, 18, 18, 0.2);
+}
+
+.home a.about__story svg {
+  transition: transform 0.25s ease;
+}
+
+.home a.about__story:hover svg {
+  transform: translateX(4px);
+}
+
+/* ---------- Call to action ---------- */
+.cta {
+  display: flex;
+  justify-content: center;
+  padding: 32px 0 24px;
+}
+
+.home a.cta__button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 0 30px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  transition: filter 0.2s ease;
+}
+
+.home a.cta__button:hover {
+  color: #ffffff;
+  filter: brightness(1.08);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  margin-top: 24px;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+
+.footer__inner,
+.footer__copy {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 32px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.footer__brand {
+  max-width: 420px;
+}
+
+.footer__name {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.footer__tagline {
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.footer__cols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+}
+
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 15px;
+}
+
+.footer__heading {
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.footer__copy {
+  padding-bottom: 32px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .bento {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas:
+      "intro intro"
+      "t1    t2"
+      "t3    t3"
+      "mail  mail"
+      "about about";
+  }
+
+  .intro__deco {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .bento {
+    grid-template-rows: auto;
+  }
+
+  .intro {
+    padding: 24px;
+  }
+
+  .intro__statement {
+    font-size: 24px;
+  }
+}
+
+/* ---------- Interactions ---------- */
+.home a.cta__button {
+  gap: 10px;
+  transition: filter 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home a.cta__button svg,
+.about__link svg {
+  transition: transform 0.25s ease;
+}
+
+.home a.cta__button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(35, 72, 242, 0.3);
+}
+
+.home a.cta__button:hover svg,
+.about__link:hover svg {
+  transform: translateX(4px);
+}
+
+.home a.cta__button:active,
+.tile:active {
+  transform: scale(0.98);
+}
+
+.about__photo {
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.about__photo:hover {
+  transform: scale(1.04) rotate(-2deg);
+}
+
+.intro__avatar {
+  transition: transform 0.3s ease;
+}
+
+.intro__avatar:hover {
+  transform: rotate(-8deg) scale(1.05);
+}
+
+/* footer links get an underline that draws in */
+.footer__col a {
+  align-self: flex-start;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat;
+  transition: background-size 0.25s ease, color 0.2s ease;
+}
+
+.footer__col a:hover {
+  background-size: 100% 1.5px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* cards rise in one after another on load */
+  .bento > .card {
+    /* "backwards" so the finished animation doesn't block the hover lift */
+    animation: home-rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+    animation-delay: calc(var(--i, 0) * 70ms);
+  }
+
+  /* the dotted globe turns slowly */
+  .intro__deco {
+    animation: home-spin 80s linear infinite;
+  }
+}
+
+@keyframes home-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes home-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile,
+  .tile__go,
+  .tile__screen,
+  .about__photo,
+  .intro__avatar,
+  .contact__icon,
+  .footer__col a,
+  .home a.cta__button,
+  .home a.cta__button svg,
+  .about__link svg {
+    transition: none;
+  }
+
+  .tile:hover,
+  .tile:hover .tile__screen,
+  .about__photo:hover,
+  .intro__avatar:hover,
+  .home a.contact__icon:hover,
+  .home a.cta__button:hover,
+  .home a.cta__button:hover svg,
+  .about__link:hover svg {
+    transform: none;
+  }
+}
+/* Project logos in the tile corner. App-icon logos fill the square; transparent marks sit inset. */
+.tile__icon--logo {
+  overflow: hidden;
+}
+
+.tile__icon--logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* The mark sits off-centre inside its PNG, so size and nudge it to centre the artwork. */
+.tile__icon--inset img {
+  width: 33px;
+  height: auto;
+  transform: translate(3.5px, 2.8px);
+}
